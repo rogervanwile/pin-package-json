@@ -1,0 +1,25 @@
+{
+  "name": "pin-package-json",
+  "version": "1.0.0",
+  "description": "CLI tool to pin all dependencies in package.json to the currently installed versions.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rogervanwile/pin-package-json.git"
+  },
+  "keywords": [
+    "package.json"
+  ],
+  "author": "Oliver Wagner",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rogervanwile/pin-package-json/issues"
+  },
+  "bin": {
+    "pin-package-json": "index.js"
+  },
+  "homepage": "https://github.com/rogervanwile/pin-package-json#readme"
+}
